@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ATLAS | VKS Technologies</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+  <h2>VKS TECHNOLOGIES</h2>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- ATLAS Project Section -->
+<section class="projects">
+
+  <h2>ATLAS</h2>
+
+  <p class="project-label">FLAGSHIP ROBOTICS PROJECT</p>
+
+  <div class="project-card">
+
+    <h3>Intelligent Robot System</h3>
+
+    <p class="project-subtitle">
+      Next Generation Intelligent Robotics
+    </p>
+
+    <p>
+      ATLAS is an early-stage robotics project
+      developed by VKS Technologies.
+      It focuses on intelligent monitoring,
+      automation and safety systems.
+    </p>
+
+    <p><strong>Developed by:</strong> VKS Technologies</p>
+
+    <p>
+      <strong>Project Status:</strong>
+      Research & Development
+    </p>
+
+    <!-- Core System Features -->
+    <h3 class="specification-heading">
+      Core System Features
+    </h3>
+
+    <ul class="atlas-features">
+      <li>Battery Monitoring System</li>
+      <li>Temperature Monitoring</li>
+      <li>Intelligent Motor Control</li>
+      <li>Emergency Safety Shutdown</li>
+      <li>System Status Monitoring</li>
+    </ul>
+
+    <!-- Technical Specifications -->
+    <h3 class="specification-heading">
+      Technical Specifications
+    </h3>
+
+    <div class="specification-grid">
+
+      <div class="specification-item">
+        <h4>Battery System</h4>
+        <p>Battery Level Monitoring</p>
+      </div>
+
+      <div class="specification-item">
+        <h4>Temperature System</h4>
+        <p>Real-Time Temperature Monitoring</p>
+      </div>
+
+      <div class="specification-item">
+        <h4>Motor Control</h4>
+        <p>Intelligent Motor Start & Stop</p>
+      </div>
+
+      <div class="specification-item">
+        <h4>Safety System</h4>
+        <p>Automatic Emergency Shutdown</p>
+      </div>
+
+    </div>
+
+    <!-- System Architecture -->
+    <h3 class="specification-heading">
+      System Architecture
+    </h3>
+
+    <p>
+      ATLAS follows a simple monitoring and control workflow.
+    </p>
+
+    <div class="specification-grid">
+
+      <div class="specification-item">
+        <h4>01. Input Monitoring</h4>
+        <p>Collects battery and temperature information.</p>
+      </div>
+
+      <div class="specification-item">
+        <h4>02. System Processing</h4>
+        <p>Checks system values and operating conditions.</p>
+      </div>
+
+      <div class="specification-item">
+        <h4>03. Motor Control</h4>
+        <p>Controls motor start and stop operations.</p>
+      </div>
+
+      <div class="specification-item">
+        <h4>04. Safety Response</h4>
+        <p>
+          Automatically stops the motor
+          when temperature reaches a critical level.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- ATLAS System Workflow -->
+    <h3 class="specification-heading">
+      ATLAS System Workflow
+    </h3>
+
+    <div class="workflow-container">
+
+      <div class="workflow-step">
+        <h4>INPUT</h4>
+        <p>Battery & Temperature</p>
+      </div>
+
+      <div class="workflow-arrow">↓</div>
+
+      <div class="workflow-step">
+        <h4>PROCESSING</h4>
+        <p>System Monitoring</p>
+      </div>
+
+      <div class="workflow-arrow">↓</div>
+
+      <div class="workflow-step">
+        <h4>CONTROL</h4>
+        <p>Motor Operations</p>
+      </div>
+
+      <div class="workflow-arrow">↓</div>
+
+      <div class="workflow-step">
+        <h4>SAFETY</h4>
+        <p>Emergency Protection</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ATLAS Live System Dashboard -->
+<section class="dashboard">
+
+  <h2>ATLAS Live System Dashboard</h2>
+
+  <p class="dashboard-subtitle">
+    Intelligent Monitoring & Control Interface
+  </p>
+
+  <div class="dashboard-grid">
+
+    <div class="dashboard-card">
+      <h3>Battery Level</h3>
+      <p class="dashboard-value" id="batteryLevel">75%</p>
+      <span>POWER AVAILABLE</span>
+
+      <div class="battery-progress">
+        <div class="battery-progress-fill" id="batteryBar"></div>
+      </div>
+
+      <div class="battery-controls">
+        <input type="number"
+               id="batteryInput"
+               min="0"
+               max="100"
+               value="75"
+               placeholder="Enter battery %">
+
+        <button onclick="updateBattery()">
+          UPDATE BATTERY
+        </button>
+      </div>
+    </div>
+
+    <div class="dashboard-card">
+      <h3>Temperature</h3>
+      <p class="dashboard-value" id="temperatureValue">30°C</p>
+      <span>NORMAL CONDITION</span>
+      <div class="temperature-progress">
+        <div class="temperature-progress-fill" id="temperatureBar"></div>
+      </div>
+      <div class="temperature-controls">
+        <input type="number"
+               id="temperatureInput"
+               min="0"
+               max="150"
+               value="30"
+               placeholder="Enter temperature">
+
+        <button onclick="updateTemperature()">
+          UPDATE TEMPERATURE
+        </button>
+      </div>
+    </div>
+
+    <div class="dashboard-card">
+      <h3>Motor Status</h3>
+
+      <p class="dashboard-value" id="motorStatus">
+        STOPPED
+      </p>
+
+      <span id="motorDescription">MOTOR INACTIVE</span>
+
+      <div class="motor-controls">
+        <button onclick="startMotor()">START MOTOR</button>
+        <button onclick="stopMotor()">STOP MOTOR</button>
+      </div>
+    </div>
+
+    <div class="dashboard-card">
+      <h3>System Health</h3>
+      <p class="dashboard-value" id="systemHealth">HEALTHY</p>
+      <span>ALL SYSTEMS NORMAL</span>
+    </div>
+
+  </div>
+
+  <p class="dashboard-note">
+    Note: Dashboard currently displays demonstration values.
+    Hardware integration is planned for a future development stage.
+  </p>
+
+</section>
+
+<!-- ATLAS System Event Log -->
+<section class="event-log">
+
+  <h2>ATLAS System Event Log</h2>
+
+  <p class="dashboard-subtitle">
+    System Activity & Safety Records
+  </p>
+
+  <div class="event-log-container" id="eventLog">
+    <div class="event-item">
+      <span>SYSTEM</span>
+      <p>ATLAS Dashboard Initialized</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- Back to Home -->
+<section class="contact">
+  <a href="index.html" class="project-button">
+    ← Back to Home
+  </a>
+</section>
+
+<!-- Footer -->
+<footer>
+
+  <h3>VKS TECHNOLOGIES</h3>
+
+  <p>Innovating Today, Engineering Tomorrow.</p>
+
+  <p>© 2026 VKS Technologies. All Rights Reserved.</p>
+
+</footer>
+
+<!-- JavaScript Connection -->
+<script src="script.js"></script>
+
+</body>
+</html>
